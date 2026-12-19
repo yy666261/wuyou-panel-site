@@ -1800,3 +1800,36 @@ body {
 .log-list li { color: #c3d6cb; }
 
 .log-list li::before { background: #557065; }
+
+/* 首屏核心能力速览 */
+.hero-pillars {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.hero-pillars .principle { padding: 16px; }
+
+.hero-pillars .principle h3 {
+  margin: 8px 0 5px;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.hero-pillars .principle p {
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 980px) {
+  .hero-pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  .hero-pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .hero-pillars .principle { padding: 13px; }
+  .hero-pillars .principle h3 { font-size: 0.9rem; }
+  .hero-pillars .principle p { font-size: 0.78rem; }
+}
